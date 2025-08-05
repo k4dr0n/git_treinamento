@@ -1,4 +1,6 @@
-# Basic GitHub Tutorial
+
+
+# Basic GitHub Tutorial - By Bruno Rodrigues
 
 GitHub is a platform for hosting and collaborating on code using Git, a version control system. Here’s a simple guide to get you started:
 
